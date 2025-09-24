@@ -1,0 +1,5 @@
+flask
+pypdf2
+pymongo
+python-dotenv
+requests
